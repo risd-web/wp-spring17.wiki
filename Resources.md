@@ -1,33 +1,11 @@
 >It's a wiki... Edit!
 
 ## Blogs/Resources about web development
-* [A List Apart](alistapart.com): Blog for people who make websites
+* [A List Apart](alistapart.com)
 * [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
-* Jeffrey Zeldman's blog http://zeldman.com
-* Article about "Content Display Patterns" http://danielmall.com/articles/content-display-patterns/
-* Way to organize your "atoms" http://patternlab.io/
-* Jeremy Keith is a smart guy: http://adactio.com/
-* https://www.w3.org/People/Berners-Lee/Kids.html#invent
-
-## Inspirational sites/designers
-* [Rafael Rozendaal](http://www.newrafael.com/websites/): Uses browser for experimentation 
-* [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
-* [Linked by Air](http://linkedbyair.net)
-* [ORG](http://o-r-g.com)
-* Flag font: https://www.scribbletone.com/typefaces/flagsmith
-* So nicely marked up (beautiful html/css): https://pages.github.com/
-* [Font made from CSS](http://yusugomori.com/projects/css-sans/fonts)
-* Fixed text with images flowing on top. http://raphaelbastide.com/diff/
-* http://davidrudnick.org/links/
-* http://www.laurelhalo.com/
-* http://naturelab.risd.edu/
-* http://www.harvardartmuseums.org/
-* http://www.ynkim.com/
-* http://www.flagsmithfont.com/manual.html
-* http://ryder-ripps.com/
-* http://jessicasvendsen.com/
-* http://brutalistwebsites.com/
-* http://www.rleonardi.com/interactive-resume/
+* [Jeffrey Zeldman's blog](http://zeldman.com)
+* Article about [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
+* [Answers for Young People](https://www.w3.org/People/Berners-Lee/Kids.html#invent) by Tim Berners-Lee
 
 ##Reading
 * https://www.ted.com/talks/roman_mars_why_city_flags_may_be_the_worst_designed_thing_you_ve_never_noticed?language=en#t-439524
@@ -74,3 +52,4 @@
 * <a href="http://www.webhook.com/">Webhook</a>
 * <a href="https://gridspree.io/">Gridspree</a>
 * <a href="https://persona.co/">Persona</a>
+
