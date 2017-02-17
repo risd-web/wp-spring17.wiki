@@ -16,7 +16,7 @@ While much of the information is available online, it's always nice to have a ha
 *  Blog on best practices and new technology: [Smashing Magazine ](http://www.smashingmagazine.com/)
 *  Other popular tutorials sites: [Tizag](http://www.tizag.com/) [HTMLDog](http://www.htmldog.com/guides/)
 *  CSS: [CSS Tricks](http://css-tricks.com/)
-* [A List Apart](alistapart.com)
+* [A List Apart](https://alistapart.com/)
 * [The Big Web Show Podcast](http://5by5.tv/bigwebshow)
 * [Jeffrey Zeldman's blog](http://zeldman.com)
 * Article about [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
