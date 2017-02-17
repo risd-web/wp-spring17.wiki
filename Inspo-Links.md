@@ -36,7 +36,7 @@
 * [Gregor Hochmuth](http://truth-and-quantity.com/)
 * [Oliver Laric](http://oliverlaric.com/pixel/oliverlaric.htm)
 * [ORG](http://o-r-g.com)
-* [Laurel Halo] http://www.laurelhalo.com/
+* [Laurel Halo](http://www.laurelhalo.com/)
 * [Na Kim](http://www.ynkim.com/)
 * [Ryder Ripps](http://ryder-ripps.com/)
 
