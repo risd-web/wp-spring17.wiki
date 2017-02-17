@@ -20,10 +20,10 @@
 * [The Johnny Cash Project](http://www.thejohnnycashproject.com/) (Chris Milk)
 * Nice markup (html/css): [Github Pages](https://pages.github.com/)
 * [Font made from CSS](http://yusugomori.com/projects/css-sans/fonts)
-* [John's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 
 ## Studios/Designers
 * [OkFocus](http://okfoc.us/)
+* [Ryder Ripps](http://ryder-ripps.com/)
 * [Linked by Air](http://new.linkedbyair.net/Work)
 * [Studio Moniker](http://studiomoniker.com/projects)
 * [Project Projects](http://www.projectprojects.com/projects/types/web)
@@ -38,7 +38,6 @@
 * [ORG](http://o-r-g.com)
 * [Laurel Halo](http://www.laurelhalo.com/)
 * [Na Kim](http://www.ynkim.com/)
-* [Ryder Ripps](http://ryder-ripps.com/)
 
 ##Institution websites
 * [MIT Self Assembly Lab](http://www.selfassemblylab.net/)
@@ -47,6 +46,7 @@
 * [Skidmore Tang Museum](https://tang.skidmore.edu/)
 
 ##Sites featuring other websites
+* [John Caserta's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 * https://www.siteinspire.com/
 * http://brutalistwebsites.com/
 * http://hoverstat.es/
