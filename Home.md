@@ -9,6 +9,7 @@ While much of the information is available online, it's always nice to have a ha
 
 ## Tutorials and Reference
 
+*  Begin with HTML / CSS course at [Codecademy] (https://www.codecademy.com/learn/web)
 *  Comprehensive documentation and guides: [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web)
 *  Quick reference and tutorials: [W3Schools](http://www.w3schools.com/html/html_xhtml.asp)
 *  Blog on best practices and new technology: [Smashing Magazine ](http://www.smashingmagazine.com/)
@@ -19,6 +20,7 @@ While much of the information is available online, it's always nice to have a ha
 * [Jeffrey Zeldman's blog](http://zeldman.com)
 * Article about [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 * [Answers for Young People](https://www.w3.org/People/Berners-Lee/Kids.html#invent) by Tim Berners-Lee
+* Dan Shiffman's Youtube lessons at The Coding Train, such as his [p5.js tutorials] (https://www.youtube.com/user/shiffman/playlists?sort=dd&view=50&shelf_id=14)
 
 
 ## Type and Typography
