@@ -1,8 +1,8 @@
 ### Steps to launch your website
 1. Choose and register your domain name
-1. Choose your hosting method and secure server space
-1. Upload files to your server
-1. Connect your domain to your server
+1. Choose your hosting method and setup server space
+1. Upload files to your server (via FTP or Github)
+1. Connect your domain to your server (follow webhost / domain name server instructions)
 
 ### Domain Name Providers
 
