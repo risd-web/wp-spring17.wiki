@@ -2,9 +2,9 @@
 * [Justin McGuirk](http://justinmcguirk.com/) (by ProjectProjects)
 * [Babak Radboy](http://www.babakradboy.com/)
 * [Rumors Studio](http://rumors-studio.com/)
-* [Item Idem](http://www.itemidem.com/) (directed by Cyril Duval)
-* [Agenzia Indipendente Di Ricerca](http://agenziaindipendentediricerca.it/) (by Zak Group)
-* [The Avery Review](http://averyreview.com/) (by Eric Hu)
+* [Item Idem](http://www.itemidem.com/) (Cyril Duval)
+* [Agenzia Indipendente Di Ricerca](http://agenziaindipendentediricerca.it/) (Zak Group)
+* [The Avery Review](http://averyreview.com/) (Eric Hu)
 * [Daniel Codega](http://www.kylestanding.com/)
 * [Robby Leonardi](http://www.rleonardi.com/interactive-resume/)
 
@@ -12,14 +12,13 @@
 * [Ants](http://www.twohundredandsixteencolors.com/ants/) (Manuel Fernández)
 * [Dither Studies](http://danieltemkin.com/DitherStudies/) (Daniel Temkin)
 * [Just Put It On a Pedestal](http://archive.rhizome.org/artbase/53270/) (Anthony Antonellis)
-* [Trash Loop](http://www.trashloop.com/) (by Rafael Rozendaal)
-* [Camerons World](http://www.cameronsworld.net/)
-* [Pointer Pointer](http://www.pointerpointer.com/) (by Studio Moniker)
-* [All the Minutes](http://alltheminutes.com/) (by Studio Moniker)
+* [Trash Loop](http://www.trashloop.com/) (Rafael Rozendaal)
+* [Camerons World](http://www.cameronsworld.net/) (Cameron Askin)
+* [Pointer Pointer](http://www.pointerpointer.com/) (Studio Moniker)
+* [All the Minutes](http://alltheminutes.com/) (Studio Moniker)
 * [The Sheep Market](http://www.thesheepmarket.com/) (Aaron Koblin)
 * [The Johnny Cash Project](http://www.thejohnnycashproject.com/) (Chris Milk)
-* Nice markup (html/css): [Github Pages](https://pages.github.com/)
-* [Font made from CSS](http://yusugomori.com/projects/css-sans/fonts)
+* [Indirect Flights](http://www.indirect.flights/)(Joe Hamilton)
 
 ## Studios/Designers
 * [OkFocus](http://okfoc.us/)
@@ -37,7 +36,9 @@
 * [Oliver Laric](http://oliverlaric.com/pixel/oliverlaric.htm)
 * [ORG](http://o-r-g.com)
 * [Laurel Halo](http://www.laurelhalo.com/)
-* [Na Kim](http://www.ynkim.com/)
+
+##Reference
+* Nice markup (html/css): [Github Pages](https://pages.github.com/)
 
 ##Institution websites
 * [MIT Self Assembly Lab](http://www.selfassemblylab.net/)
@@ -51,5 +52,3 @@
 * http://brutalistwebsites.com/
 * http://hoverstat.es/
 * http://hallointer.net/
-* http://doubledayandcartwright.com/work/category/editorial
-* http://newmaterialism.eu/
