@@ -1,3 +1,9 @@
+### Steps to launch your website
+1. Choose and register your domain name
+1. Choose your hosting method and secure server space
+1. Upload files to your server
+1. Connect your domain to your server
+
 ### Domain Name Providers
 
 *   [Namecheap](http://www.namecheap.com/)
