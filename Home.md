@@ -10,7 +10,7 @@ While much of the information is available online, it's always nice to have a ha
 ## Basic Reading
 *  What is a [URL](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)?
 *  About [Semantic HTML elements](https://www.w3schools.com/html/html5_semantic_elements.asp)
-*  A good primer: Chapter 3 of Scott Murray's [Interactive Data Visualization for the Web (http://chimera.labs.oreilly.com/books/1230000000345/ch03.html)
+*  A good primer: Chapter 3 of Scott Murray's [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/ch03.html)
 *  CSS [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/inheritance)
 
 ## Tutorials and Reference
