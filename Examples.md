@@ -2,8 +2,6 @@
 * [Justin McGuirk](http://justinmcguirk.com/) (by ProjectProjects)
 * [Babak Radboy](http://www.babakradboy.com/)
 * [Rumors Studio](http://rumors-studio.com/)
-* [Item Idem](http://www.itemidem.com/) (Cyril Duval)
-* [Agenzia Indipendente Di Ricerca](http://agenziaindipendentediricerca.it/) (Zak Group)
 * [The Avery Review](http://averyreview.com/) (Eric Hu)
 * [Daniel Codega](http://www.kylestanding.com/)
 * [Robby Leonardi](http://www.rleonardi.com/interactive-resume/)
@@ -37,16 +35,16 @@
 * [ORG](http://o-r-g.com)
 * [Laurel Halo](http://www.laurelhalo.com/)
 
-##Reference
+## Reference
 * Nice markup (html/css): [Github Pages](https://pages.github.com/)
 
-##Institution websites
+## Institution websites
 * [MIT Self Assembly Lab](http://www.selfassemblylab.net/)
 * [Nature Lab](http://naturelab.risd.edu/)
 * [Harvard Art Museums](http://www.harvardartmuseums.org/)
 * [Skidmore Tang Museum](https://tang.skidmore.edu/)
 
-##Sites featuring other websites
+## Sites featuring other websites
 * [John Caserta's Arena collection](https://www.are.na/john-caserta/html-inspiration)
 * https://www.siteinspire.com/
 * http://brutalistwebsites.com/
