@@ -17,7 +17,7 @@
 * [The Sheep Market](http://www.thesheepmarket.com/) (Aaron Koblin)
 * [The Johnny Cash Project](http://www.thejohnnycashproject.com/) (Chris Milk)
 * [My boyfriend came back from the war](http://www.teleportacia.org/war/) (Olia Lialina)
-* [Indirect Flights](http://www.indirect.flights/)(Joe Hamilton)
+* [Indirect Flights](http://www.indirect.flights/) (Joe Hamilton)
 
 ## Studios/Designers
 * [OkFocus](http://okfoc.us/)
