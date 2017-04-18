@@ -7,9 +7,15 @@ While much of the information is available online, it's always nice to have a ha
 * [CSS Secrets](http://shop.oreilly.com/product/0636920031123.do) by Lea Verou
 * [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/index.html) by Scott Murray (You can also read this online)
 
+## Basic Reading
+*  What is a [URL](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)?
+*  About [Semantic HTML elements](https://www.w3schools.com/html/html5_semantic_elements.asp)
+*  A good primer: Chapter 3 of Scott Murray's [Interactive Data Visualization for the Web (http://chimera.labs.oreilly.com/books/1230000000345/ch03.html)
+*  CSS [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/inheritance)
+
 ## Tutorials and Reference
 
-*  Begin with HTML / CSS course at [Codecademy] (https://www.codecademy.com/learn/web)
+*  Begin with HTML / CSS course at [Codecademy](https://www.codecademy.com/learn/web)
 *  Comprehensive documentation and guides: [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web)
 *  Quick reference and tutorials: [W3Schools](http://www.w3schools.com/html/html_xhtml.asp)
 *  Blog on best practices and new technology: [Smashing Magazine ](http://www.smashingmagazine.com/)
@@ -22,6 +28,16 @@ While much of the information is available online, it's always nice to have a ha
 * [Answers for Young People](https://www.w3.org/People/Berners-Lee/Kids.html#invent) by Tim Berners-Lee
 * Dan Shiffman's Youtube lessons at The Coding Train, such as his [p5.js tutorials] (https://www.youtube.com/user/shiffman/playlists?sort=dd&view=50&shelf_id=14)
 
+## Layouts / Grids
+
+*  A guide to [centering things](https://css-tricks.com/centering-css-complete-guide/)
+*   [Layout tutorials](http://learnlayout.com/)
+*   [Float tutorials](http://css.maxdesign.com.au/floatutorial/index.htm)
+*  Smashing Magazine Articles: [Fixed vs. Fluid. vs. Elastic Layouts](http://www.smashingmagazine.com/2009/06/fixed-vs-fluid-vs-elastic-layout-whats-the-right-one-for-you/) | [Designing With Grid-Based Approach](http://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/) (a bit old from 2007, but includes a comprehensive list of tutorials and references)
+*   CSS Tricks [Simple Grid Approach](http://css-tricks.com/dont-overthink-it-grids/)
+*   Articles on A List Apart: [Content-out Layout](http://alistapart.com/article/content-out-layout) | [The Infinite Grid](http://alistapart.com/article/the-infinite-grid) | [Fluid Grids](http://alistapart.com/article/fluidgrids)
+*  Try Masonry http://masonry.desandro.com/
+*   Using [Style Tiles](http://styletil.es/)
 
 ## Type and Typography
 
@@ -92,16 +108,6 @@ While much of the information is available online, it's always nice to have a ha
 * [Gridspree](https://gridspree.io/) 
 * [Persona](https://persona.co/)
 
-
-## Layouts / Grids
-
-*   Smashing Magazine Articles: [Fixed vs. Fluid. vs. Elastic Layouts](http://www.smashingmagazine.com/2009/06/fixed-vs-fluid-vs-elastic-layout-whats-the-right-one-for-you/) | [Designing With Grid-Based Approach](http://www.smashingmagazine.com/2007/04/designing-with-grid-based-approach/) (a bit old from 2007, but includes a comprehensive list of tutorials and references)
-*   CSS Tricks [Simple Grid Approach](http://css-tricks.com/dont-overthink-it-grids/)
-*   Articles on A List Apart: [Content-out Layout](http://alistapart.com/article/content-out-layout) | [The Infinite Grid](http://alistapart.com/article/the-infinite-grid) | [Fluid Grids](http://alistapart.com/article/fluidgrids)
-* Try Masonry http://masonry.desandro.com/
-*   [Layout tutorials](http://learnlayout.com/)
-*   [Float tutorials](http://css.maxdesign.com.au/floatutorial/index.htm)
-*   Using [Style Tiles](http://styletil.es/)
 
 ## Media Queries & Responsive design
 
