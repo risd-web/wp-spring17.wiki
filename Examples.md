@@ -3,7 +3,6 @@
 * [Babak Radboy](http://www.babakradboy.com/)
 * [Rumors Studio](http://rumors-studio.com/)
 * [The Avery Review](http://averyreview.com/) (Eric Hu)
-* [Daniel Codega](http://www.kylestanding.com/)
 * [Robby Leonardi](http://www.rleonardi.com/interactive-resume/)
 
 ## Etc, etc.
